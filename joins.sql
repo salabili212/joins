@@ -51,7 +51,7 @@ ON orders.ShipVia = shippers.ShipperID
 where orders.ShipCountry = 'Germany';
 
 
-/*6. List the order id, order date, ship name, ship address of all orders that ordered
+/*6. List the order id, order date, ship name,, ship address of all orders that ordered
 "Sasquatch Ale*/
 SELECT orders.OrderID, orders.OrderDate, orders.ShipName, orders.ShipAddress
 FROM orders
