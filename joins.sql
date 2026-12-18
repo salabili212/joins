@@ -53,10 +53,11 @@ where orders.ShipCountry = 'Germany';
 
 /*6. List the order id, order date, ship name, ship address of all orders that ordered
 "Sasquatch Ale*/
-select OrderID,OrderDate,ShipName,ShipAddress,products.ProductName
-From orders
-inner JOIN products
-
+SELECT orders.OrderID, orders.OrderDate, orders.ShipName, orders.ShipAddress
+FROM orders
+         JOIN `order details` AS od ON orders.OrderID = od.OrderID
+         JOIN products AS p ON od.ProductID = p.ProductID
+WHERE p.ProductName = 'Sasquatch Ale';
 
 
 
